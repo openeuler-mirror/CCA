@@ -12,8 +12,8 @@ kernel版本（Host及Guest）：kernel-6.6.0-142.0.0.127.oe2403sp3.aarch64.rpm
 qemu版本： qemu-8.2.0-71.oe2403sp3.aarch64  
 libvirt版本：libvirt-9.10.0-27.oe2403sp3.aarch64  
 
-[镜像下载](http://121.36.84.172/dailybuild/EBS-openEuler-24.03-LTS-SP3/openeuler-2026-03-27-02-11-15/virtual_machine_img/aarch64/)  
-[Repo源](http://121.36.84.172/dailybuild/EBS-openEuler-24.03-LTS-SP3/openeuler-2026-03-27-02-11-15/everything/aarch64/)
+[镜像下载](https://dl-cdn.openeuler.openatom.cn/openEuler-24.03-LTS-SP3/virtual_machine_img/aarch64/openEuler-24.03-LTS-SP3-aarch64.qcow2.xz)  
+[Repo源](https://dl-cdn.openeuler.openatom.cn/openEuler-24.03-LTS-SP3/everything/aarch64/)
 
 下文涉及的设备直通功能需要BIOS 导入对应的License，以支持CCA、SMMU和KAE。  
 
